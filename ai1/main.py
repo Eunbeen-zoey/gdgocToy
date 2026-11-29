@@ -33,6 +33,9 @@ MOCK_RESULT = {
     "extra": {"prize_detail": "대상 500만원", "theme": "AI 활용 캠퍼스 서비스"},
     "link": "https://example.com/contest/123",
     "source_format": "text",
+    "mode": "온라인",
+    "team_type": "둘다",
+    "target_group": "대학(원)생",
 }
 
 
