@@ -33,8 +33,8 @@ class PostingOut(BaseModel):
     activity_period: Optional[str] = None
     extra: Optional[Extra] = None
     mode: Optional[Literal["온라인", "오프라인", "혼합"]] = None
-    team_type: Optional[Literal["개인", "팀", "둘다"]] = None
-    target_group: Optional[str] = None
+    participation: Optional[Literal["개인", "팀", "무관"]] = None   # team_type을 대체
+    max_grade: Optional[int] = None
 
 class AnalyzeRequest(BaseModel):
     url: Optional[str] = None
